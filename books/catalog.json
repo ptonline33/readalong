@@ -78,6 +78,17 @@
       "path": "books/qaready-plan/"
     },
     {
+      "id": "qi-gong",
+      "title": "Qi Gong",
+      "subtitle": "A plain-English guide to posture, breath, and attention",
+      "author": "Readalong Originals",
+      "description": "What qi gong actually is, where it came from, the three adjustments of body, breath, and mind, a short practice you can try, and an honest look at what the evidence supports and what it does not.",
+      "color": "#3f9d8f",
+      "duration": 1283.26,
+      "chapters": 11,
+      "path": "books/qi-gong/"
+    },
+    {
       "id": "what-smoking-does",
       "title": "What Smoking Does to Your Body and Mind",
       "subtitle": "The honest, plain-English story",

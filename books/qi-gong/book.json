@@ -1,0 +1,398 @@
+{
+  "id": "qi-gong",
+  "title": "Qi Gong",
+  "subtitle": "A plain-English guide to posture, breath, and attention",
+  "author": "Readalong Originals",
+  "description": "What qi gong actually is, where it came from, the three adjustments of body, breath, and mind, a short practice you can try, and an honest look at what the evidence supports and what it does not.",
+  "color": "#3f9d8f",
+  "narrator": "Andrew (Microsoft neural voice)",
+  "epub": "book.epub",
+  "duration": 1283.26,
+  "chapters": [
+    {
+      "title": "What Qi Gong Is",
+      "audio": "audio/ch01.mp3",
+      "duration": 118.27,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 2.448
+        },
+        {
+          "start": 3.048,
+          "end": 28.68
+        },
+        {
+          "start": 29.28,
+          "end": 53.04
+        },
+        {
+          "start": 53.64,
+          "end": 77.544
+        },
+        {
+          "start": 78.144,
+          "end": 98.712
+        },
+        {
+          "start": 99.312,
+          "end": 118.224
+        }
+      ]
+    },
+    {
+      "title": "Where It Came From",
+      "audio": "audio/ch02.mp3",
+      "duration": 133.54,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 2.28
+        },
+        {
+          "start": 2.88,
+          "end": 30.96
+        },
+        {
+          "start": 31.56,
+          "end": 60.744
+        },
+        {
+          "start": 61.344,
+          "end": 83.592
+        },
+        {
+          "start": 84.192,
+          "end": 108.144
+        },
+        {
+          "start": 108.744,
+          "end": 133.488
+        }
+      ]
+    },
+    {
+      "title": "The First Adjustment: The Body",
+      "audio": "audio/ch03.mp3",
+      "duration": 135.29,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.264
+        },
+        {
+          "start": 3.864,
+          "end": 26.112
+        },
+        {
+          "start": 26.712,
+          "end": 45.912
+        },
+        {
+          "start": 46.512,
+          "end": 67.392
+        },
+        {
+          "start": 67.992,
+          "end": 91.848
+        },
+        {
+          "start": 92.448,
+          "end": 116.16
+        },
+        {
+          "start": 116.76,
+          "end": 135.24
+        }
+      ]
+    },
+    {
+      "title": "The Second Adjustment: The Breath",
+      "audio": "audio/ch04.mp3",
+      "duration": 130.03,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.504
+        },
+        {
+          "start": 4.104,
+          "end": 25.464
+        },
+        {
+          "start": 26.064,
+          "end": 47.688
+        },
+        {
+          "start": 48.288,
+          "end": 67.632
+        },
+        {
+          "start": 68.232,
+          "end": 89.376
+        },
+        {
+          "start": 89.976,
+          "end": 110.04
+        },
+        {
+          "start": 110.64,
+          "end": 129.984
+        }
+      ]
+    },
+    {
+      "title": "The Third Adjustment: Attention",
+      "audio": "audio/ch05.mp3",
+      "duration": 120.74,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.408
+        },
+        {
+          "start": 4.008,
+          "end": 22.704
+        },
+        {
+          "start": 23.304,
+          "end": 39.216
+        },
+        {
+          "start": 39.816,
+          "end": 57.744
+        },
+        {
+          "start": 58.344,
+          "end": 82.704
+        },
+        {
+          "start": 83.304,
+          "end": 100.416
+        },
+        {
+          "start": 101.016,
+          "end": 120.696
+        }
+      ]
+    },
+    {
+      "title": "Standing Practice",
+      "audio": "audio/ch06.mp3",
+      "duration": 105.5,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 2.64
+        },
+        {
+          "start": 3.24,
+          "end": 22.584
+        },
+        {
+          "start": 23.184,
+          "end": 42.192
+        },
+        {
+          "start": 42.792,
+          "end": 60.36
+        },
+        {
+          "start": 60.96,
+          "end": 75.0
+        },
+        {
+          "start": 75.6,
+          "end": 88.56
+        },
+        {
+          "start": 89.16,
+          "end": 105.456
+        }
+      ]
+    },
+    {
+      "title": "Moving Forms",
+      "audio": "audio/ch07.mp3",
+      "duration": 110.9,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 2.52
+        },
+        {
+          "start": 3.12,
+          "end": 22.176
+        },
+        {
+          "start": 22.776,
+          "end": 39.936
+        },
+        {
+          "start": 40.536,
+          "end": 58.56
+        },
+        {
+          "start": 59.16,
+          "end": 78.504
+        },
+        {
+          "start": 79.104,
+          "end": 92.856
+        },
+        {
+          "start": 93.456,
+          "end": 110.856
+        }
+      ]
+    },
+    {
+      "title": "Meridians and Dantian",
+      "audio": "audio/ch08.mp3",
+      "duration": 108.36,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.168
+        },
+        {
+          "start": 3.768,
+          "end": 22.488
+        },
+        {
+          "start": 23.088,
+          "end": 39.912
+        },
+        {
+          "start": 40.512,
+          "end": 58.536
+        },
+        {
+          "start": 59.136,
+          "end": 74.472
+        },
+        {
+          "start": 75.072,
+          "end": 93.456
+        },
+        {
+          "start": 94.056,
+          "end": 108.312
+        }
+      ]
+    },
+    {
+      "title": "A Ten Minute Practice",
+      "audio": "audio/ch09.mp3",
+      "duration": 103.61,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 2.76
+        },
+        {
+          "start": 3.36,
+          "end": 14.304
+        },
+        {
+          "start": 14.904,
+          "end": 28.464
+        },
+        {
+          "start": 29.064,
+          "end": 43.752
+        },
+        {
+          "start": 44.352,
+          "end": 60.288
+        },
+        {
+          "start": 60.888,
+          "end": 75.24
+        },
+        {
+          "start": 75.84,
+          "end": 88.68
+        },
+        {
+          "start": 89.28,
+          "end": 103.56
+        }
+      ]
+    },
+    {
+      "title": "What It Can and Cannot Do",
+      "audio": "audio/ch10.mp3",
+      "duration": 118.37,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.072
+        },
+        {
+          "start": 3.672,
+          "end": 22.752
+        },
+        {
+          "start": 23.352,
+          "end": 45.048
+        },
+        {
+          "start": 45.648,
+          "end": 60.768
+        },
+        {
+          "start": 61.368,
+          "end": 80.664
+        },
+        {
+          "start": 81.264,
+          "end": 102.096
+        },
+        {
+          "start": 102.696,
+          "end": 118.32
+        }
+      ]
+    },
+    {
+      "title": "Making It a Habit",
+      "audio": "audio/ch11.mp3",
+      "duration": 98.64,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 2.52
+        },
+        {
+          "start": 3.12,
+          "end": 17.352
+        },
+        {
+          "start": 17.952,
+          "end": 32.232
+        },
+        {
+          "start": 32.832,
+          "end": 48.816
+        },
+        {
+          "start": 49.416,
+          "end": 68.088
+        },
+        {
+          "start": 68.688,
+          "end": 82.44
+        },
+        {
+          "start": 83.04,
+          "end": 98.592
+        }
+      ]
+    }
+  ],
+  "audiobook": {
+    "file": "audiobook.mp3",
+    "duration": 1283.26
+  }
+}

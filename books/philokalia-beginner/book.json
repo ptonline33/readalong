@@ -1,0 +1,370 @@
+{
+  "id": "philokalia-beginner",
+  "title": "Philokalia for Beginners",
+  "subtitle": "A read-along path from The Way of a Pilgrim to the volumes",
+  "author": "Readalong Originals",
+  "description": "A gentle starting path for readers of The Way of a Pilgrim: what the Philokalia is, why the pilgrim keeps referring to it, the Jesus Prayer, bridge books, and a simple thirty day plan.",
+  "color": "#8a6d3b",
+  "narrator": "Andrew (Microsoft neural voice)",
+  "epub": "book.epub",
+  "duration": 992.28,
+  "chapters": [
+    {
+      "title": "What the Philokalia Is",
+      "audio": "audio/ch01.mp3",
+      "duration": 104.93,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.072
+        },
+        {
+          "start": 3.672,
+          "end": 24.096
+        },
+        {
+          "start": 24.696,
+          "end": 45.696
+        },
+        {
+          "start": 46.296,
+          "end": 66.36
+        },
+        {
+          "start": 66.96,
+          "end": 87.864
+        },
+        {
+          "start": 88.464,
+          "end": 104.88
+        }
+      ]
+    },
+    {
+      "title": "Why the Pilgrim Keeps Mentioning It",
+      "audio": "audio/ch02.mp3",
+      "duration": 99.0,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.336
+        },
+        {
+          "start": 3.936,
+          "end": 22.656
+        },
+        {
+          "start": 23.256,
+          "end": 41.208
+        },
+        {
+          "start": 41.808,
+          "end": 64.128
+        },
+        {
+          "start": 64.728,
+          "end": 82.944
+        },
+        {
+          "start": 83.544,
+          "end": 98.952
+        }
+      ]
+    },
+    {
+      "title": "Before You Open the Five Volumes",
+      "audio": "audio/ch03.mp3",
+      "duration": 97.56,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.672
+        },
+        {
+          "start": 4.272,
+          "end": 26.568
+        },
+        {
+          "start": 27.168,
+          "end": 43.872
+        },
+        {
+          "start": 44.472,
+          "end": 61.464
+        },
+        {
+          "start": 62.064,
+          "end": 80.016
+        },
+        {
+          "start": 80.616,
+          "end": 97.512
+        }
+      ]
+    },
+    {
+      "title": "Step One, Finish the Pilgrim",
+      "audio": "audio/ch04.mp3",
+      "duration": 80.4,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.552
+        },
+        {
+          "start": 4.152,
+          "end": 18.768
+        },
+        {
+          "start": 19.368,
+          "end": 35.712
+        },
+        {
+          "start": 36.312,
+          "end": 52.032
+        },
+        {
+          "start": 52.632,
+          "end": 69.072
+        },
+        {
+          "start": 69.672,
+          "end": 80.352
+        }
+      ]
+    },
+    {
+      "title": "Step Two, Learn the Jesus Prayer",
+      "audio": "audio/ch05.mp3",
+      "duration": 89.11,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 4.032
+        },
+        {
+          "start": 4.632,
+          "end": 20.928
+        },
+        {
+          "start": 21.528,
+          "end": 40.008
+        },
+        {
+          "start": 40.608,
+          "end": 56.544
+        },
+        {
+          "start": 57.144,
+          "end": 70.464
+        },
+        {
+          "start": 71.064,
+          "end": 89.064
+        }
+      ]
+    },
+    {
+      "title": "Step Three, Use a Bridge Book",
+      "audio": "audio/ch06.mp3",
+      "duration": 87.86,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.84
+        },
+        {
+          "start": 4.44,
+          "end": 24.84
+        },
+        {
+          "start": 25.44,
+          "end": 39.192
+        },
+        {
+          "start": 39.792,
+          "end": 59.28
+        },
+        {
+          "start": 59.88,
+          "end": 74.448
+        },
+        {
+          "start": 75.048,
+          "end": 87.816
+        }
+      ]
+    },
+    {
+      "title": "Step Four, Enter the Volumes Slowly",
+      "audio": "audio/ch07.mp3",
+      "duration": 82.22,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 4.224
+        },
+        {
+          "start": 4.824,
+          "end": 21.216
+        },
+        {
+          "start": 21.816,
+          "end": 41.328
+        },
+        {
+          "start": 41.928,
+          "end": 56.28
+        },
+        {
+          "start": 56.88,
+          "end": 68.688
+        },
+        {
+          "start": 69.288,
+          "end": 82.176
+        }
+      ]
+    },
+    {
+      "title": "What You Will Meet Inside",
+      "audio": "audio/ch08.mp3",
+      "duration": 89.47,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 2.832
+        },
+        {
+          "start": 3.432,
+          "end": 17.664
+        },
+        {
+          "start": 18.264,
+          "end": 32.16
+        },
+        {
+          "start": 32.76,
+          "end": 46.2
+        },
+        {
+          "start": 46.8,
+          "end": 62.376
+        },
+        {
+          "start": 62.976,
+          "end": 78.504
+        },
+        {
+          "start": 79.104,
+          "end": 89.424
+        }
+      ]
+    },
+    {
+      "title": "A Thirty Day Reading Path",
+      "audio": "audio/ch09.mp3",
+      "duration": 91.73,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.288
+        },
+        {
+          "start": 3.888,
+          "end": 17.784
+        },
+        {
+          "start": 18.384,
+          "end": 30.648
+        },
+        {
+          "start": 31.248,
+          "end": 46.344
+        },
+        {
+          "start": 46.944,
+          "end": 60.528
+        },
+        {
+          "start": 61.128,
+          "end": 79.224
+        },
+        {
+          "start": 79.824,
+          "end": 91.68
+        }
+      ]
+    },
+    {
+      "title": "Reading Without Getting Hurt",
+      "audio": "audio/ch10.mp3",
+      "duration": 99.14,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.168
+        },
+        {
+          "start": 3.768,
+          "end": 18.36
+        },
+        {
+          "start": 18.96,
+          "end": 37.44
+        },
+        {
+          "start": 38.04,
+          "end": 52.968
+        },
+        {
+          "start": 53.568,
+          "end": 69.144
+        },
+        {
+          "start": 69.744,
+          "end": 84.096
+        },
+        {
+          "start": 84.696,
+          "end": 99.096
+        }
+      ]
+    },
+    {
+      "title": "A One Page Rule",
+      "audio": "audio/ch11.mp3",
+      "duration": 70.85,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 2.904
+        },
+        {
+          "start": 3.504,
+          "end": 17.304
+        },
+        {
+          "start": 17.904,
+          "end": 29.76
+        },
+        {
+          "start": 30.36,
+          "end": 44.376
+        },
+        {
+          "start": 44.976,
+          "end": 58.464
+        },
+        {
+          "start": 59.064,
+          "end": 70.8
+        }
+      ]
+    }
+  ],
+  "audiobook": {
+    "file": "audiobook.mp3",
+    "duration": 992.28
+  }
+}

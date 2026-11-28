@@ -4,6 +4,15 @@ Project changes, newest first.
 
 ---
 
+## 2026-11-28 — Philokalia for Beginners (EPUB + audiobook)
+
+- **Layman:** Added *Philokalia for Beginners: A read-along path from The Way of a Pilgrim to the volumes*. Eleven short chapters explain what the Philokalia is, why the pilgrim keeps referring to it, how to begin the Jesus Prayer, which bridge books to use first, how to enter the five-volume English translation slowly, and a thirty day path with a one-page daily rule. It also includes a chapter on reading safely and checking the fruit in ordinary life.
+- **Technical:** Added `tools/make_philokalia_book.py` and `source/philokalia-beginner.json` (11 chapters, 58 paragraphs, plain ASCII for edge-tts). Built with `build.py`: `book.epub`, `audiobook.mp3`, 11 per-chapter MP3s, `book.json` read-along timings, and a regenerated `books/catalog.json` (10 books). Narrated by Andrew.
+- Bumped `sw.js` to `readalong-v7` so installed copies pick up the new catalog entry.
+- **Verification:** All 58 EPUB paragraphs match the source exactly; 69 timed elements (heading plus paragraphs per chapter); 12 MP3 files decode cleanly; audiobook is 992.28 seconds (16.5 min), mono 24 kHz 64 kbps.
+
+---
+
 ## 2026-11-15 — Qi Gong (EPUB + audiobook)
 
 - **Layman:** Added *Qi Gong: A plain-English guide to posture, breath, and attention* — 11 chapters narrated by the natural Microsoft neural voice Andrew, with a matching EPUB and read-along timings. It covers what qi gong is, where it came from, the three adjustments (body, breath, mind), standing practice and moving forms such as the Eight Pieces of Brocade, meridians and dantian, a complete ten-minute routine, and an honest chapter on what the research does and does not support. Traditional concepts are presented as traditional frameworks, with plain-language equivalents and safety notes woven throughout.

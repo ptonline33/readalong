@@ -67,6 +67,17 @@
       "path": "books/istqb-ctfl/"
     },
     {
+      "id": "philokalia-beginner",
+      "title": "Philokalia for Beginners",
+      "subtitle": "A read-along path from The Way of a Pilgrim to the volumes",
+      "author": "Readalong Originals",
+      "description": "A gentle starting path for readers of The Way of a Pilgrim: what the Philokalia is, why the pilgrim keeps referring to it, the Jesus Prayer, bridge books, and a simple thirty day plan.",
+      "color": "#8a6d3b",
+      "duration": 992.28,
+      "chapters": 11,
+      "path": "books/philokalia-beginner/"
+    },
+    {
       "id": "qaready-plan",
       "title": "The QAReady Plan",
       "subtitle": "Twenty-four weeks from the service desk to a QA Analyst role",

@@ -1,6 +1,17 @@
 {
   "books": [
     {
+      "id": "caffeine",
+      "title": "Caffeine: The Borrowed Energy",
+      "subtitle": "What it really does, and why it only hides the tiredness",
+      "author": "Readalong Originals",
+      "description": "A plain-English guide to what caffeine actually does inside the body, why it feels like energy even though it is mostly hiding fatigue, and how to use it without wrecking your sleep.",
+      "color": "#b07d4f",
+      "duration": 1515.26,
+      "chapters": 10,
+      "path": "books/caffeine/"
+    },
+    {
       "id": "fasting-three-days",
       "title": "Fasting for Three Days",
       "subtitle": "What happens hour by hour",

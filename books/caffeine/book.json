@@ -1,0 +1,443 @@
+{
+  "id": "caffeine",
+  "title": "Caffeine: The Borrowed Energy",
+  "subtitle": "What it really does, and why it only hides the tiredness",
+  "author": "Readalong Originals",
+  "description": "A plain-English guide to what caffeine actually does inside the body, why it feels like energy even though it is mostly hiding fatigue, and how to use it without wrecking your sleep.",
+  "color": "#b07d4f",
+  "narrator": "Andrew (Microsoft neural voice)",
+  "epub": "book.epub",
+  "duration": 1515.26,
+  "chapters": [
+    {
+      "title": "A Cup of Borrowed Energy",
+      "audio": "audio/ch01.mp3",
+      "duration": 148.2,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.0
+        },
+        {
+          "start": 3.6,
+          "end": 20.592
+        },
+        {
+          "start": 21.192,
+          "end": 40.392
+        },
+        {
+          "start": 40.992,
+          "end": 58.632
+        },
+        {
+          "start": 59.232,
+          "end": 78.144
+        },
+        {
+          "start": 78.744,
+          "end": 99.36
+        },
+        {
+          "start": 99.96,
+          "end": 118.752
+        },
+        {
+          "start": 119.352,
+          "end": 139.296
+        },
+        {
+          "start": 139.896,
+          "end": 148.152
+        }
+      ]
+    },
+    {
+      "title": "What Caffeine Actually Is",
+      "audio": "audio/ch02.mp3",
+      "duration": 147.86,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.336
+        },
+        {
+          "start": 3.936,
+          "end": 24.312
+        },
+        {
+          "start": 24.912,
+          "end": 45.768
+        },
+        {
+          "start": 46.368,
+          "end": 63.744
+        },
+        {
+          "start": 64.344,
+          "end": 92.016
+        },
+        {
+          "start": 92.616,
+          "end": 113.904
+        },
+        {
+          "start": 114.504,
+          "end": 135.696
+        },
+        {
+          "start": 136.296,
+          "end": 147.816
+        }
+      ]
+    },
+    {
+      "title": "The Key and the Lock",
+      "audio": "audio/ch03.mp3",
+      "duration": 153.46,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.048
+        },
+        {
+          "start": 3.648,
+          "end": 16.008
+        },
+        {
+          "start": 16.608,
+          "end": 39.12
+        },
+        {
+          "start": 39.72,
+          "end": 54.192
+        },
+        {
+          "start": 54.792,
+          "end": 74.256
+        },
+        {
+          "start": 74.856,
+          "end": 92.664
+        },
+        {
+          "start": 93.264,
+          "end": 111.936
+        },
+        {
+          "start": 112.536,
+          "end": 135.264
+        },
+        {
+          "start": 135.864,
+          "end": 153.408
+        }
+      ]
+    },
+    {
+      "title": "The Honest Timeline",
+      "audio": "audio/ch04.mp3",
+      "duration": 157.61,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 2.832
+        },
+        {
+          "start": 3.432,
+          "end": 14.832
+        },
+        {
+          "start": 15.432,
+          "end": 36.288
+        },
+        {
+          "start": 36.888,
+          "end": 55.872
+        },
+        {
+          "start": 56.472,
+          "end": 78.048
+        },
+        {
+          "start": 78.648,
+          "end": 99.672
+        },
+        {
+          "start": 100.272,
+          "end": 121.296
+        },
+        {
+          "start": 121.896,
+          "end": 139.152
+        },
+        {
+          "start": 139.752,
+          "end": 157.56
+        }
+      ]
+    },
+    {
+      "title": "It Does Not Give You Energy",
+      "audio": "audio/ch05.mp3",
+      "duration": 157.13,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.168
+        },
+        {
+          "start": 3.768,
+          "end": 16.152
+        },
+        {
+          "start": 16.752,
+          "end": 39.216
+        },
+        {
+          "start": 39.816,
+          "end": 58.632
+        },
+        {
+          "start": 59.232,
+          "end": 84.504
+        },
+        {
+          "start": 85.104,
+          "end": 108.552
+        },
+        {
+          "start": 109.152,
+          "end": 125.664
+        },
+        {
+          "start": 126.264,
+          "end": 142.944
+        },
+        {
+          "start": 143.544,
+          "end": 157.08
+        }
+      ]
+    },
+    {
+      "title": "Sleep and the Debt Collector",
+      "audio": "audio/ch06.mp3",
+      "duration": 156.58,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.552
+        },
+        {
+          "start": 4.152,
+          "end": 16.224
+        },
+        {
+          "start": 16.824,
+          "end": 38.04
+        },
+        {
+          "start": 38.64,
+          "end": 57.408
+        },
+        {
+          "start": 58.008,
+          "end": 75.024
+        },
+        {
+          "start": 75.624,
+          "end": 95.112
+        },
+        {
+          "start": 95.712,
+          "end": 114.096
+        },
+        {
+          "start": 114.696,
+          "end": 139.272
+        },
+        {
+          "start": 139.872,
+          "end": 156.528
+        }
+      ]
+    },
+    {
+      "title": "Tolerance and the Withdrawal Headache",
+      "audio": "audio/ch07.mp3",
+      "duration": 149.54,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.816
+        },
+        {
+          "start": 4.416,
+          "end": 18.0
+        },
+        {
+          "start": 18.6,
+          "end": 38.016
+        },
+        {
+          "start": 38.616,
+          "end": 54.816
+        },
+        {
+          "start": 55.416,
+          "end": 75.936
+        },
+        {
+          "start": 76.536,
+          "end": 101.208
+        },
+        {
+          "start": 101.808,
+          "end": 121.416
+        },
+        {
+          "start": 122.016,
+          "end": 137.328
+        },
+        {
+          "start": 137.928,
+          "end": 149.496
+        }
+      ]
+    },
+    {
+      "title": "The Crash and the Loop",
+      "audio": "audio/ch08.mp3",
+      "duration": 138.41,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.12
+        },
+        {
+          "start": 3.72,
+          "end": 11.76
+        },
+        {
+          "start": 12.36,
+          "end": 33.096
+        },
+        {
+          "start": 33.696,
+          "end": 47.064
+        },
+        {
+          "start": 47.664,
+          "end": 66.312
+        },
+        {
+          "start": 66.912,
+          "end": 86.736
+        },
+        {
+          "start": 87.336,
+          "end": 103.8
+        },
+        {
+          "start": 104.4,
+          "end": 122.376
+        },
+        {
+          "start": 122.976,
+          "end": 138.36
+        }
+      ]
+    },
+    {
+      "title": "How Much, and Who Should Be Careful",
+      "audio": "audio/ch09.mp3",
+      "duration": 152.3,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.648
+        },
+        {
+          "start": 4.248,
+          "end": 10.968
+        },
+        {
+          "start": 11.568,
+          "end": 32.808
+        },
+        {
+          "start": 33.408,
+          "end": 52.272
+        },
+        {
+          "start": 52.872,
+          "end": 76.44
+        },
+        {
+          "start": 77.04,
+          "end": 96.384
+        },
+        {
+          "start": 96.984,
+          "end": 114.192
+        },
+        {
+          "start": 114.792,
+          "end": 135.024
+        },
+        {
+          "start": 135.624,
+          "end": 152.256
+        }
+      ]
+    },
+    {
+      "title": "Using Caffeine Without Being Used",
+      "audio": "audio/ch10.mp3",
+      "duration": 154.18,
+      "elements": [
+        {
+          "start": 0.0,
+          "end": 3.72
+        },
+        {
+          "start": 4.32,
+          "end": 21.96
+        },
+        {
+          "start": 22.56,
+          "end": 40.584
+        },
+        {
+          "start": 41.184,
+          "end": 59.976
+        },
+        {
+          "start": 60.576,
+          "end": 75.816
+        },
+        {
+          "start": 76.416,
+          "end": 93.912
+        },
+        {
+          "start": 94.512,
+          "end": 113.256
+        },
+        {
+          "start": 113.856,
+          "end": 135.696
+        },
+        {
+          "start": 136.296,
+          "end": 154.128
+        }
+      ]
+    }
+  ],
+  "audiobook": {
+    "file": "audiobook.mp3",
+    "duration": 1515.26
+  }
+}

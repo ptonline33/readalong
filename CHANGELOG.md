@@ -4,6 +4,15 @@ Project changes, newest first.
 
 ---
 
+## 2026-12-05 — Caffeine: The Borrowed Energy (EPUB + audiobook)
+
+- **Layman:** Added *Caffeine: The Borrowed Energy: What it really does, and why it only hides the tiredness*. Ten short chapters explain what caffeine is, how it blocks adenosine rather than creating energy, its real timeline and half-life, why it masks fatigue while leaving the underlying sleep debt untouched, the crash-and-borrow loop, tolerance and withdrawal, sensible dosing, and who should be careful. Narrated by Andrew with matching EPUB and read-along timings.
+- **Technical:** Added `source/caffeine.json` (10 chapters, 79 paragraphs, plain ASCII for edge-tts). Built with `build.py`: `book.epub`, `audiobook.mp3`, 10 per-chapter MP3s, `book.json` read-along timings, and a regenerated `books/catalog.json` (11 books).
+- Bumped `sw.js` to `readalong-v8` so installed copies pick up the new catalog entry.
+- **Verification:** All 79 EPUB paragraphs match the source exactly; 89 timed elements (heading plus paragraphs per chapter); 11 MP3 files decode cleanly; audiobook is 1515.26 seconds (25.3 min), mono 24 kHz 64 kbps.
+
+---
+
 ## 2026-11-28 — Philokalia for Beginners (EPUB + audiobook)
 
 - **Layman:** Added *Philokalia for Beginners: A read-along path from The Way of a Pilgrim to the volumes*. Eleven short chapters explain what the Philokalia is, why the pilgrim keeps referring to it, how to begin the Jesus Prayer, which bridge books to use first, how to enter the five-volume English translation slowly, and a thirty day path with a one-page daily rule. It also includes a chapter on reading safely and checking the fruit in ordinary life.
